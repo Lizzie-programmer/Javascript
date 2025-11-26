@@ -39,3 +39,6 @@ This app uses the GitHub API without authentication, which has a rate limit of 6
 ## License
 
 MIT License - feel free to use this project for learning and personal use.
+
+<img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/9de8d08e-f1aa-4020-8e91-0d595a7921d1" />
+
